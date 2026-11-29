@@ -4,4 +4,4 @@
 	ignore = dirty
 [submodule "third_party/xodus-cli"]
 	path = third_party/xodus-cli
-	url = https://github.com/icex/xodus.git
+	url = https://github.com/ExposedCat/xodus.git
