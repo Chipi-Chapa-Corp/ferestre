@@ -27,8 +27,10 @@ requires = [
 wants = ["appmodel.package-identity"]
 
 [status]
-state   = "untested"
-summary = "Starts; play has not been checked yet."
+state         = "playable"
+summary       = "Plays; more than an hour of play confirmed by the player."
+last-verified = 2026-11-29
+verified-with = "Xbox PC package 100.202.0.0, launched from Raesir through Ferestre 0.1.28."
 
 [[issues]]
 symptom = "The game exits at once with status 41 and no window"
