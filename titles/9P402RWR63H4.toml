@@ -27,10 +27,8 @@ requires = [
 wants = ["appmodel.package-identity"]
 
 [status]
-state         = "menus"
-summary       = "Starts and reaches Epic Online Services; not yet taken into play."
-last-verified = 2026-11-29
-verified-with = "Game Pass package 100.202.0.0 on launcher 0.1.28 and runtime 11.0.20261124.1: the player confirmed the game starts on a Wayland desktop through XWayland"
+state   = "untested"
+summary = "Starts; play has not been checked yet."
 
 [[issues]]
 symptom = "The game exits at once with status 41 and no window"
