@@ -215,7 +215,7 @@ jobs:
       - name: System libraries
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev protobuf-compiler
+          sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev libssl-dev protobuf-compiler
 
       - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable branch
         with:
@@ -229,6 +229,13 @@ jobs:
           python3 scripts/source-pins.py verify xodus --directory third_party/xodus-cli
           cargo build --locked --release --manifest-path third_party/xodus-cli/Cargo.toml \
               -p xodus-cli -p xodus-service
+          for bin in xodus-cli xodus-service; do
+              needed=$(readelf -d "third_party/xodus-cli/target/release/$bin")
+              if grep -Eq 'NEEDED.*lib(ssl|crypto)\.so\.3' <<< "$needed"; then
+                  echo "::error::$bin still requires OpenSSL 3 at runtime"
+                  exit 1
+              fi
+          done
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
@@ -365,6 +372,7 @@ jobs:
             --bin target/release/ferestre \
             --client third_party/xodus-cli/target/release/xodus-cli \
             --version "$VERSION" \
+            --app-id com.chipichapa.ferestre \
             --out out
 
       - name: Checksums
@@ -456,8 +464,8 @@ jobs:
           launcher="$RUNNER_TEMP/launcher"
           mkdir -p "$launcher"
           tar -xaf "out/ferestre-$VERSION-x86_64.tar.zst" -C "$launcher" \
-              "ferestre-$VERSION/usr/bin/ferestre"
-          FERESTRE_EXPECT_PUBKEY_IN="$launcher/ferestre-$VERSION/usr/bin/ferestre" \
+              "ferestre-$VERSION/usr/bin/ferestre-gui"
+          FERESTRE_EXPECT_PUBKEY_IN="$launcher/ferestre-$VERSION/usr/bin/ferestre-gui" \
               packaging/sign-release.sh out "$tag_version"
           ls -l out
 

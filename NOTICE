@@ -28,7 +28,7 @@ LGPL-2.1-or-later (see LICENSE.LGPL-2.1)
 
 GPL-3.0-only
 ------------
-  https://github.com/icex/xodus
+  https://github.com/Chipi-Chapa-Corp/xodus
 
   Modifications to Xodus, which ships a bare GPLv3 with no "or any later
   version" grant and no per-file headers, so it is GPL-3.0-only. The modified client retains that licence.

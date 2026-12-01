@@ -199,8 +199,8 @@ detected and not included". Those are the documented gaps, not oversights.
 
 ## The client fork, pinned
 
-`ferestre-client` builds `icex/xodus` commit
-`a4f9d5ccd8747656b2197cbf87f7d467c7f61ec7`, matching the Xodus pin in
+`ferestre-client` builds `Chipi-Chapa-Corp/xodus` commit
+`a8702da3e4ae47683d8103b025b28f3a3fb7b188`, matching the Xodus pin in
 [`sources.lock.json`](../../sources.lock.json). There is one Git source and no
 patch-application stage. The package installs its corresponding-source URL
 alongside the client and service.

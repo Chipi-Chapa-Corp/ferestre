@@ -3762,6 +3762,7 @@ fn install_runtime_release(
             release.artefact(),
             &archive,
             || cancellation.requested(),
+            public_key,
         )
     } else {
         http::download_signed(

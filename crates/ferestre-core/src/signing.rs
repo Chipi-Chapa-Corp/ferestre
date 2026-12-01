@@ -40,6 +40,9 @@ use std::path::Path;
 /// key it signs with.
 pub const RELEASE_PUBLIC_KEY: &str = "RWQhHyR/MHoTJtPui/l2Xbhp3ETYauN4ErUGb6wYrjpw/rzt+874RvOb";
 
+/// Signing key for launcher releases published by the Chipi-Chapa-Corp fork.
+pub const LAUNCHER_PUBLIC_KEY: &str = "RWTeiEdWAt82EZS1hXsQ1jqUdc1z5LHt1pN6jEWJ22spMJo5zyBZUa6N";
+
 /// What [`RELEASE_PUBLIC_KEY`] holds until the real key is put in.
 pub const RELEASE_PUBLIC_KEY_PLACEHOLDER: &str = "FERESTRE_RELEASE_PUBLIC_KEY_PLACEHOLDER";
 

@@ -98,7 +98,7 @@ class SourcePinsTests(unittest.TestCase):
         commit=re.search(r'^_commit=([0-9a-f]{40})$',recipe,re.M)[1]
         self.assertEqual(commit,pins['xodus']['commit'])
         info=(ROOT/'packaging/aur/ferestre-client/.SRCINFO').read_text()
-        self.assertIn('https://github.com/icex/xodus.git#commit='+commit,info)
+        self.assertIn(pins['xodus']['repository']+'#commit='+commit,info)
         self.assertNotIn('.patch',info)
     def test_build_paths_use_fork_sources_without_patch_application(self):
         for name in ('.github/workflows/runtime.yml','.github/workflows/release.yml','.github/workflows/rust.yml','scripts/install-xodus-proton.sh','packaging/aur/ferestre-client/PKGBUILD'):

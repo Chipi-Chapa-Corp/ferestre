@@ -284,6 +284,7 @@ pub fn download_signed_https(
     artefact: crate::signing::Artefact,
     dest: &Path,
     cancelled: impl Fn() -> bool,
+    public_key: &str,
 ) -> Result<()> {
     download_release(
         url,
@@ -295,7 +296,7 @@ pub fn download_signed_https(
             https_only: true,
             ..LARGE
         },
-        crate::signing::RELEASE_PUBLIC_KEY,
+        public_key,
     )
 }
 

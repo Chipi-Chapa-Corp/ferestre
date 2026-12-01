@@ -103,6 +103,8 @@ concurrency:
 
 jobs:
   plan:
+    # The fork consumes upstream's signed runtime and only releases the launcher.
+    if: github.repository == 'icex/ferestre'
     runs-on: ubuntu-24.04
     # A tag may wait for main's build of the same inputs.
     timeout-minutes: 330

@@ -5,29 +5,29 @@
 # executable is encrypted on disk and exists decrypted only inside a memfd that
 # `xodus-cli run` hands to Wine.
 #
-# Built directly from the pinned icex/Xodus fork. The GPL client remains a
+# Built directly from the pinned Chipi-Chapa-Corp/xodus fork. The GPL client remains a
 # separate process and package from the MIT launcher.
 
 pkgname=ferestre-client
-pkgver=0.1.0.r166.ga31215b
+pkgver=0.1.0.r169.ga8702da
 pkgrel=2
 pkgdesc='Xodus client for Microsoft Store titles, with the Ferestre fixes (sign-in, licences, MSIXVC download and decrypt)'
 arch=('x86_64')
-url='https://github.com/icex/xodus'
+url='https://github.com/Chipi-Chapa-Corp/xodus'
 license=('GPL-3.0-only')
 
 # From the NEEDED entries of the built xodus-cli and xodus-service. webkit2gtk
-# and gtk3 come from wry/tao, which draw the Microsoft sign-in window; the
-# service itself needs only dbus and openssl.
+# and gtk3 come from wry/tao, which draw the Microsoft sign-in window.
+# The eappx dependency still requires OpenSSL headers at build time.
 depends=(
   'glibc' 'gcc-libs'
   'webkit2gtk-4.1'          # also supplies libjavascriptcoregtk-4.1
   'gtk3' 'gdk-pixbuf2' 'cairo' 'glib2'
   'libsoup3'
   'dbus'
-  'openssl'
 )
 makedepends=(
+  'openssl'
   'cargo'
   'cmake'       # libz-ng-sys builds zlib-ng
   'git'
@@ -46,7 +46,7 @@ provides=('xodus-cli' 'xodus-service')
 conflicts=('xodus-cli' 'xodus-cli-git')
 
 # The same exact source commit as sources.lock.json and the AppImage build.
-_commit=a31215ba075350a723baec870647901f5ff915cd
+_commit=a8702da3e4ae47683d8103b025b28f3a3fb7b188
 # GCC's LTO objects, from the C code in the crypto crates, are not something
 # Rust's own linker can read: the link fails with undefined symbols.
 options=('!lto')
