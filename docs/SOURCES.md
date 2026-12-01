@@ -4,7 +4,7 @@ Ferestre builds the components it modifies directly from forks. Fixes live as co
 
 | Component | Fork | Purpose |
 |---|---|---|
-| Xodus | [Chipi-Chapa-Corp/xodus](https://github.com/Chipi-Chapa-Corp/xodus/tree/ferestre-openssl-compat) | Microsoft sign-in, licences, package downloads and the local service |
+| Xodus | [Chipi-Chapa-Corp/xodus](https://github.com/Chipi-Chapa-Corp/xodus/tree/ferestre) | Microsoft sign-in, licences, package downloads and the local service |
 | Proton | [icex/Proton-UWP](https://github.com/icex/Proton-UWP/tree/ferestre) | Runtime wrapper and pinned runtime dependencies |
 | Wine | [icex/wine](https://github.com/icex/wine/tree/ferestre) | GDK title loading, Windows APIs and game input |
 | xgameruntime | [icex/xgameruntime](https://github.com/icex/xgameruntime/tree/ferestre) | Xbox GDK runtime implementation |

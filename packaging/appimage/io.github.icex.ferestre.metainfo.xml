@@ -74,6 +74,9 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.1.31" date="2026-12-01">
+      <description><p>Includes RuneScape: Dragonwilds support and pipelined parallel range downloads in the bundled Xodus client.</p></description>
+    </release>
     <release version="0.1.30" date="2026-12-01">
       <description><p>The bundled Xodus client starts on systems that ship OpenSSL 4.</p></description>
     </release>

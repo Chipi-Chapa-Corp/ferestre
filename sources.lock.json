@@ -3,10 +3,12 @@
   "components": {
     "xodus": {
       "repository": "https://github.com/Chipi-Chapa-Corp/xodus.git",
-      "commit": "a8702da3e4ae47683d8103b025b28f3a3fb7b188",
+      "commit": "72013dece75701f8ccf1d4b393d7087ddbcbe690",
       "upstream": "https://github.com/xodus-gaming/xodus.git",
       "upstream_commit": "3e75c9f2d3aad2ea2fdc488d92d0163eb68c1a60",
       "modified_paths": [
+        ".github/workflows/rust.yml",
+        ".github/workflows/wiki.yml",
         "Cargo.lock",
         "Cargo.toml",
         "README.md",
