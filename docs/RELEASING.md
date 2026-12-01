@@ -2,7 +2,7 @@
 
 Chipi-Chapa-Corp publishes the launcher under `v<version>` tags. The fork uses
 the `release` environment's `MINISIGN_SECRET_KEY` and embeds the corresponding
-`LAUNCHER_PUBLIC_KEY` in the GUI for AppImage updates. Raesir uses the same
+`LAUNCHER_PUBLIC_KEY` in the CLI that verifies AppImage updates. Raesir uses the same
 public key for managed CLI installs. Runtime and DLSSNR releases still come
 from `icex/ferestre` and use the upstream `RELEASE_PUBLIC_KEY`.
 

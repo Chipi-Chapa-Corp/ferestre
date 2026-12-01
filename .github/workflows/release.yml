@@ -464,8 +464,8 @@ jobs:
           launcher="$RUNNER_TEMP/launcher"
           mkdir -p "$launcher"
           tar -xaf "out/ferestre-$VERSION-x86_64.tar.zst" -C "$launcher" \
-              "ferestre-$VERSION/usr/bin/ferestre-gui"
-          FERESTRE_EXPECT_PUBKEY_IN="$launcher/ferestre-$VERSION/usr/bin/ferestre-gui" \
+              "ferestre-$VERSION/usr/bin/ferestre"
+          FERESTRE_EXPECT_PUBKEY_IN="$launcher/ferestre-$VERSION/usr/bin/ferestre" \
               packaging/sign-release.sh out "$tag_version"
           ls -l out
 

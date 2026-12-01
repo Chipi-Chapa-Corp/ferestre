@@ -1,4 +1,4 @@
-# Ferestre 0.1.29
+# Ferestre 0.1.30
 
 The bundled Xodus client and service now start on Fedora 45 without the
 OpenSSL 3 shared libraries. The client includes the XAL and Secret Service

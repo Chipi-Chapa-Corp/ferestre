@@ -429,7 +429,7 @@ class WorkflowTests(unittest.TestCase):
 
     def test_the_published_launcher_must_trust_the_signing_key(self):
         job = load(REPO / '.github/workflows/release.yml')['jobs']['publish']
-        self.assertTrue(any('FERESTRE_EXPECT_PUBKEY_IN=' in t and 'usr/bin/ferestre' in t
+        self.assertTrue(any('FERESTRE_EXPECT_PUBKEY_IN=' in t and 'usr/bin/ferestre"' in t
                             for t in runs(job)))
 
     def test_every_cargo_call_uses_the_lockfile(self):
