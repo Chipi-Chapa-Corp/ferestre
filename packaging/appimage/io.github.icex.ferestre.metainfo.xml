@@ -74,6 +74,9 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.1.32" date="2026-12-04">
+      <description><p>Syncs with upstream Ferestre 0.1.30 (ntsync/fsync fallback, Dragonwilds prefix preservation, runtime XUser registration) and updates the bundled Xodus client with Store device ticket normalization and STS sign-in validation.</p></description>
+    </release>
     <release version="0.1.31" date="2026-12-01">
       <description><p>Includes RuneScape: Dragonwilds support and pipelined parallel range downloads in the bundled Xodus client.</p></description>
     </release>

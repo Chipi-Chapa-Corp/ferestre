@@ -3,7 +3,7 @@
   "components": {
     "xodus": {
       "repository": "https://github.com/Chipi-Chapa-Corp/xodus.git",
-      "commit": "72013dece75701f8ccf1d4b393d7087ddbcbe690",
+      "commit": "486d8af37c3a0fc64ea7ced0c7d746bcb253cf58",
       "upstream": "https://github.com/xodus-gaming/xodus.git",
       "upstream_commit": "3e75c9f2d3aad2ea2fdc488d92d0163eb68c1a60",
       "modified_paths": [
@@ -103,7 +103,8 @@
         "crates/xodus/src/secrets.rs",
         "crates/xodus/src/tokens/device.rs",
         "crates/xodus/src/tokens/manager.rs",
-        "crates/xodus/tests/key_chain_file.rs"
+        "crates/xodus/tests/key_chain_file.rs",
+        "docs/xodus/login.md"
       ]
     },
     "xgameruntime": {
